@@ -1,0 +1,12 @@
+[package]
+name = "linus"
+description = "linus - kernel manager"
+license = "MIT"
+version = "0.1.0"
+edition = "2024"
+
+repository = "https://github.com/ax-x2/linus"
+homepage = "https://1000x.sh"
+
+[dependencies]
+
